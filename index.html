@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Debtor</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <button class="card" id="debtorBtn">
+      <i class="fa-solid fa-person-running"></i>
+      <span>Debtors</span>
+    </button>
+    <button class="card" id="newDebtBtn">
+      <i class="fa-solid fa-file-invoice-dollar"></i>
+      <span>New Debt</span>
+    </button>
+    <button class="card" id="settingBtn">
+      <i class="fa-solid fa-gear"></i>
+      <span>Settings</span>
+    </button>
+  </div>
+
+  <!-- Modal -->
+  <div id="debtorModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>All Debts</h2>
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>Full Name</th>
+            <th>Type</th>
+            <th>Initial Debt</th>
+            <th>Payed Amount</th>
+            <th>Owing Amount</th>
+            <th>Currency</th>
+            <th>Record Date</th>
+            <th>Payback</th>
+            <th>Payback Progress</th>
+            <th></th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody class="tbody">
+          <tr>
+            <td><i style="color: red;" class="fa-solid fa-user"></i> </td>
+            <td>Khalid Hassan Thewinner</td>
+            <td>Individual</td>
+            <td>20000000.00</td>
+            <td>4300.00</td>
+            <td>19995700.00</td>
+            <td>USD</td>
+            <td>2023-09-10</td>
+            <td>2023-09-11</td>
+            <td>0%</td>
+            <td><i class="fa-solid fa-edit"></i></td>
+            <td><i style="color: red" class="fa-solid fa-trash"></i></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+<!-- Form input new dept -->
+<!-- New Debt Modal -->
+<div id="newDebtModal" class="modal hidden">
+  <div class="modal-form">
+    <div class="modal-header">
+      <h3>New Debt</h3>
+      <span class="close-form">&times;</span>
+    </div>
+
+    <!-- Form -->
+    <form id="newdept_form">
+      <input class="input" id="fullname" type="text" placeholder="Full Name">
+      <div id="fullname_feedback"></div>
+
+      <input id="id_no" type="text" placeholder="ID. No">
+      <div id="id_no_feedback"></div>
+
+      <input id="location" type="text" placeholder="Location">
+      <div id="location_feedback"></div>
+
+      <input id="email" type="email" placeholder="Email">
+      <div id="email_feedback"></div>
+
+      <input id="phonenumber" type="text" placeholder="Phone Number">
+      <div id="phonenumber_feedback"></div>
+
+      <input id="debt" type="number" placeholder="Initial Debt">
+      <div id="debt_feedback"></div>
+
+      <select id="type_options">
+        <option value="">--Type--</option>
+        <option value="Individual">Individual</option>
+        <option value="Organisation">Organisation</option>
+      </select>
+      <div id="type_feedback"></div>
+
+      <select id="currency_options">
+        <option value="">--Currency--</option>
+        <option value="USD">USD</option>
+        <option value="TZS">TZS</option>
+      </select>
+      <div id="currency_feedback"></div>
+
+      <input id="date" type="date">
+      <div id="date_feedback"></div>
+
+      <button type="submit" class="save-btn">Save</button>
+    </form>
+  </div>
+</div>
+
+
+  <!-- setting -->
+<div id="modal_setting" class="modal hidden">
+<div class="modal-form">
+<div class="modal-header">
+<h3>Settings</h3>
+<span class="close_seting">&times;</span>
+ </div>
+<form action="">
+<input type="text" placeholder="Company|Organisation">
+<select required>
+<option value="">--Language--</option>
+<option value="Individual">English</option>
+</select>
+ <button type="submit" class="save-btn">Save</button>
+</form>
+
+</div>
+</div>
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
